@@ -1,0 +1,53 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Data files (large / sensitive)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+
+# Trained model binaries
+models/checkpoints/*.pkl
+
+# Logs & TensorBoard
+logs/
+
+# Generated PDFs and paper materials
+paper_materials/
+generate_paper.py
+generate_report.py
+
+# Figures (generated at runtime)
+figures/
+
+# Results (generated at runtime)
+results/
+
+# Claude project files
+.claude/
+
+# Kaggle credentials
+.kaggle/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
